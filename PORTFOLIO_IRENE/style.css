@@ -189,7 +189,6 @@ ul { padding: 0; list-style: none; }
 }
 .titulo-linea { display: block; }
 .sangria { padding-left: .92em; }
-.titulo-rol { text-transform: none; }
 /* La "O" de DevSecOps pintada: mismas medidas que la O de Playfair Display */
 .circulo {
     display: inline-block;
