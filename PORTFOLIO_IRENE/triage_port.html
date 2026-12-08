@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TriPage — Irene Oliver</title>
     <link rel="stylesheet" href="tripage_detail.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;800;900&family=Syne:wght@400;700;800&family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="vendor/fuentes/fuentes.css">
+    <!-- Iconos SVG de Lucide v1.89.0 (licencia ISC, ver vendor/lucide/LICENSE) -->
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
     <style>
         .detalle-contexto-puntos {
             display: flex;
@@ -183,13 +183,13 @@
                 <div class="detalle-contexto-puntos">
                     <div class="detalle-contexto-punto">
                         <div class="detalle-contexto-icono">
-                            <i data-lucide="grip"></i>
+                            <svg aria-hidden="true" class="lucide lucide-grip" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="5" r="1" /> <circle cx="19" cy="5" r="1" /> <circle cx="5" cy="5" r="1" /> <circle cx="12" cy="12" r="1" /> <circle cx="19" cy="12" r="1" /> <circle cx="5" cy="12" r="1" /> <circle cx="12" cy="19" r="1" /> <circle cx="19" cy="19" r="1" /> <circle cx="5" cy="19" r="1" /> </svg>
                         </div>
                         <p id="tp-contexto-2">Incluso las enfermeras más experimentadas cometen errores.</p>
                     </div>
                     <div class="detalle-contexto-punto">
                         <div class="detalle-contexto-icono">
-                            <i data-lucide="grip"></i>
+                            <svg aria-hidden="true" class="lucide lucide-grip" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="5" r="1" /> <circle cx="19" cy="5" r="1" /> <circle cx="5" cy="5" r="1" /> <circle cx="12" cy="12" r="1" /> <circle cx="19" cy="12" r="1" /> <circle cx="5" cy="12" r="1" /> <circle cx="12" cy="19" r="1" /> <circle cx="19" cy="19" r="1" /> <circle cx="5" cy="19" r="1" /> </svg>
                         </div>
                         <p id="tp-contexto-3">El entrenamiento mediante simulación sí mejora la precisión.</p>
                     </div>
@@ -280,7 +280,7 @@
                 <div class="proceso-paso">
                     <div class="proceso-circulo-exterior">
                         <div class="proceso-circulo-interior">
-                            <i data-lucide="search"></i>
+                            <svg aria-hidden="true" class="lucide lucide-search" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /> </svg>
                         </div>
                     </div>
                     <p class="proceso-paso-titulo">Investigación</p>
@@ -292,7 +292,7 @@
                 <div class="proceso-paso">
                     <div class="proceso-circulo-exterior">
                         <div class="proceso-circulo-interior">
-                            <i data-lucide="pencil-ruler"></i>
+                            <svg aria-hidden="true" class="lucide lucide-pencil-ruler" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M13 7 8.7 2.7a2.41 2.41 0 0 0-3.4 0L2.7 5.3a2.41 2.41 0 0 0 0 3.4L7 13" /> <path d="m8 6 2-2" /> <path d="m18 16 2-2" /> <path d="m17 11 4.3 4.3c.94.94.94 2.46 0 3.4l-2.6 2.6c-.94.94-2.46.94-3.4 0L11 17" /> <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /> <path d="m15 5 4 4" /> </svg>
                         </div>
                     </div>
                     <p class="proceso-paso-titulo">Diseño</p>
@@ -304,7 +304,7 @@
                 <div class="proceso-paso">
                     <div class="proceso-circulo-exterior">
                         <div class="proceso-circulo-interior">
-                            <i data-lucide="graduation-cap"></i>
+                            <svg aria-hidden="true" class="lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /> </svg>
                         </div>
                     </div>
                     <p class="proceso-paso-titulo">Validación</p>
@@ -326,21 +326,21 @@
             <div class="ia-texto-simple">
                 <div class="ia-bloque">
                     <div class="ia-bloque-header">
-                        <div class="ia-bloque-icono"><i data-lucide="bug"></i></div>
+                        <div class="ia-bloque-icono"><svg aria-hidden="true" class="lucide lucide-bug" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 20v-9" /> <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" /> <path d="M14.12 3.88 16 2" /> <path d="M21 21a4 4 0 0 0-3.81-4" /> <path d="M21 5a4 4 0 0 1-3.55 3.97" /> <path d="M22 13h-4" /> <path d="M3 21a4 4 0 0 1 3.81-4" /> <path d="M3 5a4 4 0 0 0 3.55 3.97" /> <path d="M6 13H2" /> <path d="m8 2 1.88 1.88" /> <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" /> </svg></div>
                         <p class="ia-bloque-titulo" id="tp-ia-title1">Debugging y refactoring</p>
                     </div>
                     <p class="ia-bloque-texto" id="tp-ia-texto1">Usé Claude para entender errores en la lógica del temporizador y el localStorage, y para revisar y limpiar el código. No para copiar soluciones, para entender qué fallaba y por qué.</p>
                 </div>
                 <div class="ia-bloque">
                     <div class="ia-bloque-header">
-                        <div class="ia-bloque-icono"><i data-lucide="file-text"></i></div>
+                        <div class="ia-bloque-icono"><svg aria-hidden="true" class="lucide lucide-file-text" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /> </svg></div>
                         <p class="ia-bloque-titulo" id="tp-ia-title2">Documentación</p>
                     </div>
                     <p class="ia-bloque-texto" id="tp-ia-texto2">Me ayudó a escribir el README del proyecto y a estructurar la documentación del código.</p>
                 </div>
                 <div class="ia-bloque">
                     <div class="ia-bloque-header">
-                        <div class="ia-bloque-icono"><i data-lucide="layout-dashboard"></i></div>
+                        <div class="ia-bloque-icono"><svg aria-hidden="true" class="lucide lucide-layout-dashboard" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="7" height="9" x="3" y="3" rx="1" /> <rect width="7" height="5" x="14" y="3" rx="1" /> <rect width="7" height="9" x="14" y="12" rx="1" /> <rect width="7" height="5" x="3" y="16" rx="1" /> </svg></div>
                         <p class="ia-bloque-titulo" id="tp-ia-title3">Exploración de diseño</p>
                     </div>
                     <p class="ia-bloque-texto" id="tp-ia-texto3">Usé ChatGPT para generar distintas versiones de layout, mockups y el logo del proyecto antes de ponerme a codificar. Vi qué quedaba mejor y tomé las decisiones finales desde ahí.</p>
@@ -355,14 +355,14 @@
             <div class="ia-texto-simple">
                 <div class="ia-bloque">
                     <div class="ia-bloque-header">
-                        <div class="ia-bloque-icono"><i data-lucide="graduation-cap"></i></div>
+                        <div class="ia-bloque-icono"><svg aria-hidden="true" class="lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /> <path d="M22 10v6" /> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /> </svg></div>
                         <p class="ia-bloque-titulo" id="tp-result-title1">Lo que aprendí</p>
                     </div>
                     <p class="ia-bloque-texto" id="tp-result-texto1">Construir TriPage fue donde más aprendí. Tuve que aprender JavaScript de verdad para que funcionara, usar Git para no perderme, documentar para no olvidar lo que había hecho, e integrar IA en el desarrollo como una herramienta más.</p>
                 </div>
                 <div class="ia-bloque">
                     <div class="ia-bloque-header">
-                        <div class="ia-bloque-icono"><i data-lucide="trending-up"></i></div>
+                        <div class="ia-bloque-icono"><svg aria-hidden="true" class="lucide lucide-trending-up" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /> </svg></div>
                         <p class="ia-bloque-titulo" id="tp-result-title2">Resultados obtenidos</p>
                     </div>
                     <p class="ia-bloque-texto" id="tp-result-texto2">El estudio confirma que el entrenamiento mediante simulación mejora la precisión en el triaje. Por eso TriPage está actualmente en validación con enfermeras y estudiantes de medicina de la UPF. Cuenta con 50 casos clínicos en español e inglés y el siguiente paso es reescribirlo en React.</p>
@@ -412,9 +412,12 @@
 
     </main>
 
+    <p class="pie-legal" id="tp-pie">© 2026 Irene Oliver · Web personal sin fines comerciales · Esta web no usa cookies</p>
+
     <script>
         const textos = {
             es: {
+                pie: "© 2026 Irene Oliver · Web personal sin fines comerciales · Esta web no usa cookies",
                 contexto: `Un estudio realizado en 7 hospitales de Asturias reveló que <strong>1 de cada 10 clasificaciones de triaje son incorrectas.</strong>`,
                 contexto2: "Incluso las enfermeras más experimentadas cometen errores.",
                 contexto3: "El entrenamiento mediante simulación sí mejora la precisión.",
@@ -454,6 +457,7 @@
                 test3: '"Lo usaré para repasar el ECOE. Los casos son realistas y el nivel de dificultad está bien graduado."'
             },
             en: {
+                pie: "© 2026 Irene Oliver · Personal, non-commercial website · This site uses no cookies",
                 contexto: `A study across 7 hospitals in Asturias found that <strong>1 in 10 triage classifications are incorrect.</strong>`,
                 contexto2: "Even the most experienced nurses make mistakes.",
                 contexto3: "Simulation-based training improves accuracy.",
@@ -536,9 +540,8 @@
             document.getElementById("tp-test1").textContent = textos[idioma].test1
             document.getElementById("tp-test2").textContent = textos[idioma].test2
             document.getElementById("tp-test3").textContent = textos[idioma].test3
+            document.getElementById("tp-pie").textContent = textos[idioma].pie
         })
-
-        lucide.createIcons()
     </script>
 
 </body>

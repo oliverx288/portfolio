@@ -5,6 +5,7 @@
     /* ---------- TEXTOS ES / EN ---------- */
     const textos = {
         es: {
+            pieLegal: "© 2026 Irene Oliver · Web personal sin fines comerciales · Esta web no usa cookies",
             navInicio: "Inicio",
             navProyectos: "Proyectos",
             navContacto: "Contacto",
@@ -26,6 +27,7 @@
             grupoCert: "Certificaciones"
         },
         en: {
+            pieLegal: "© 2026 Irene Oliver · Personal, non-commercial website · This site uses no cookies",
             navInicio: "Home",
             navProyectos: "Projects",
             navContacto: "Contact",
