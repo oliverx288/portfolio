@@ -264,7 +264,8 @@ ul { padding: 0; list-style: none; }
 /* Proyectos */
 .galeria {
     flex: 999 1 600px; min-width: 0;
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 20px);
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 20px);
+    max-width: 760px;
 }
 .proyecto { display: flex; flex-direction: column; gap: 12px; }
 .proyecto-imagen {
@@ -277,12 +278,6 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
     box-shadow: 0 6px 24px rgba(17, 80, 239, .12);
 }
 .proyecto-imagen-logo img { height: auto; object-fit: contain; }
-.proyecto-imagen-vacia {
-    display: flex; align-items: center; justify-content: center;
-    border: 1px dashed rgba(17, 80, 239, .45); background: rgba(17, 80, 239, .05);
-    font-family: 'Playfair Display', serif; font-size: clamp(22px, 2.1vw, 30px); line-height: 1.1;
-    color: var(--azul); text-align: center;
-}
 .proyecto-cabecera { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .proyecto-nombre { font-size: 15px; text-transform: uppercase; letter-spacing: -.03em; }
 .proyecto-tags { font-size: 12px; color: var(--texto-suave); text-transform: uppercase; }
@@ -336,7 +331,6 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
 
 /* ===================== RESPONSIVE ===================== */
 @media (max-width: 1024px) {
-    .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .certificados { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
