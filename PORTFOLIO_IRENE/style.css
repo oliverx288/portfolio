@@ -306,6 +306,7 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
     padding: 16px; border-radius: 12px; background: var(--fondo-claro);
 }
 .certificado img { flex: none; }
+.certificado-svg { margin: 0 5px; }
 .certificado i { flex: none; width: 40px; text-align: center; font-size: 30px; }
 .certificado-nombre { font-size: 14px; text-transform: uppercase; }
 .certificado-origen { margin-top: 2px; font-family: 'Manrope', sans-serif; font-size: 13px; color: var(--texto-suave); }
