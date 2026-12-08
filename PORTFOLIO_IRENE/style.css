@@ -329,14 +329,15 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
     margin: 20px var(--margen) var(--margen);
     padding: clamp(36px, 4vw, 56px) clamp(22px, 3.3vw, 48px);
     border-radius: 24px; background: var(--azul);
-    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 22px;
 }
 .contacto-titulo {
-    font-family: 'Playfair Display', serif; font-weight: 400; text-transform: uppercase;
-    font-size: clamp(54px, 6.7vw, 96px); line-height: .9;
+    font-family: 'Archivo', sans-serif; font-weight: 500; text-transform: uppercase;
+    font-size: clamp(36px, 4.4vw, 64px); line-height: .95; letter-spacing: -.045em;
 }
+.contacto-correo { text-transform: none; letter-spacing: 0; }
 .contacto-ciudad {
-    display: flex; align-items: center; gap: 8px; margin-top: 14px;
+    display: flex; align-items: center; gap: 8px;
     font-size: 14px; text-transform: uppercase; letter-spacing: .02em; opacity: .9;
 }
 .contacto-enlaces { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -382,7 +383,7 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
     .tecnologia { height: 44px; font-size: 13px; padding-right: 14px; }
     .tecnologia i { width: 30px; height: 30px; font-size: 18px; }
 
-    .contacto { flex-direction: column; align-items: stretch; }
+    .contacto { align-items: stretch; }
     .contacto-enlaces .pastilla { justify-content: center; flex: 1 1 auto; }
 }
 

@@ -23,8 +23,7 @@
             enDesarrollo: "En desarrollo",
             grupoDevops: "Cloud y DevOps",
             grupoDesarrollo: "Desarrollo",
-            grupoCert: "Certificaciones",
-            hablemos: "Hablemos"
+            grupoCert: "Certificaciones"
         },
         en: {
             navInicio: "Home",
@@ -45,8 +44,7 @@
             enDesarrollo: "In development",
             grupoDevops: "Cloud & DevOps",
             grupoDesarrollo: "Development",
-            grupoCert: "Certifications",
-            hablemos: "Let's talk"
+            grupoCert: "Certifications"
         }
     };
 
