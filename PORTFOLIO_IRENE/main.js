@@ -20,7 +20,7 @@
             verProyecto: "Ver proyecto",
             aempsTitulo: "Proyecto AEMPS",
             aempsDesc: "Consulta de problemas de suministro de medicamentos con datos de la API CIMA. Auditoría de seguridad incluida.",
-            enDesarrollo: "En desarrollo",
+            verDemo: "Ver demo",
             grupoDevops: "Cloud y DevOps",
             grupoDesarrollo: "Desarrollo",
             grupoCert: "Certificaciones"
@@ -41,7 +41,7 @@
             verProyecto: "View project",
             aempsTitulo: "AEMPS Project",
             aempsDesc: "Lookup of medicine supply problems using data from the CIMA API. Includes a security audit.",
-            enDesarrollo: "In development",
+            verDemo: "Live demo",
             grupoDevops: "Cloud & DevOps",
             grupoDesarrollo: "Development",
             grupoCert: "Certifications"
