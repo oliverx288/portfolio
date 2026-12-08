@@ -380,3 +380,167 @@ body::after {
     height: 28px;
     width: auto;
 }
+/* ===================== RESPONSIVE ===================== */
+
+/* Tablet y móvil: una sola columna */
+@media (max-width: 1024px) {
+
+    .pagina-principal {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        padding: 88px 24px 96px;
+        gap: 32px;
+        min-height: auto;
+    }
+
+    .hero-principal {
+        grid-column: 1;
+        grid-row: 1;
+        padding-top: 0;
+    }
+
+    .hero-principal-titulo {
+        font-size: clamp(48px, 13vw, 70px);
+        padding-left: 0;
+    }
+
+    /* Los círculos de la "O" escalan con el texto */
+    .letra-circulo,
+    .letra-cuadrado {
+        width: 0.77em;
+        height: 0.77em;
+        vertical-align: -0.06em;
+    }
+
+    .proyecto-card-placeholder {
+        grid-column: 1;
+        grid-row: 2;
+        padding: 0;
+    }
+
+    .intro-nombre {
+        font-size: clamp(30px, 8vw, 40px);
+    }
+
+    /* El salto de línea forzado corta mal la frase en pantallas estrechas */
+    .hero-principal-currently br {
+        display: none;
+    }
+
+    .proyecto-card {
+        grid-column: 1;
+        grid-row: 3;
+        flex-direction: column;
+        height: auto;
+        margin-top: 0;
+        padding: 24px;
+        gap: 20px;
+    }
+
+    .proyecto-card-derecha {
+        order: 1;
+        height: auto;
+        width: 100%;
+    }
+
+    .proyecto-card-izquierda {
+        order: 2;
+        width: 100%;
+        min-width: 0;
+        height: auto;
+    }
+
+    .proyectos-label {
+        transform: none;
+        width: auto;
+        margin: 0 0 8px;
+    }
+
+    .proyecto-card-titulo {
+        margin: 0 0 8px;
+    }
+
+    .proyecto-card-desc {
+        max-width: none;
+    }
+
+    .proyecto-card-link {
+        margin-top: 16px;
+        margin-bottom: 0;
+    }
+
+    .proyecto-card-imagen {
+        transform: none;
+    }
+
+    .stack-footer {
+        grid-column: 1;
+        grid-row: 4;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        padding: 8px 0;
+        margin-top: 0;
+    }
+
+    /* Redes: fila arriba a la izquierda, se van con el scroll */
+    .social-lateral {
+        position: absolute;
+        top: 26px;
+        left: 24px;
+        transform: none;
+        flex-direction: row;
+        gap: 18px;
+    }
+
+    .social-lateral-link {
+        font-size: 22px;
+    }
+
+    .idioma-portfolio {
+        position: absolute;
+    }
+
+    /* Puntos de proyectos: barra fija abajo, centrada */
+    .nav-dots {
+        top: auto;
+        bottom: 20px;
+        right: 50%;
+        transform: translateX(50%);
+        flex-direction: row;
+        gap: 12px;
+        padding: 10px 14px;
+        background: rgba(255, 255, 255, 0.85);
+        border-radius: 999px;
+        box-shadow: 0 4px 16px rgba(43, 124, 184, 0.18);
+        backdrop-filter: blur(6px);
+    }
+}
+
+/* Móvil */
+@media (max-width: 600px) {
+
+    .pagina-principal {
+        padding: 80px 20px 96px;
+        gap: 28px;
+    }
+
+    .proyecto-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .stack-icon-pill {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+    }
+
+    .stack-icon-pill i {
+        font-size: 24px;
+    }
+
+    .stack-icon-pill img {
+        height: 24px;
+    }
+}

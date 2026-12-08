@@ -715,3 +715,122 @@ body {
     height: 18px;
     stroke-width: 1.5;
 }
+/* ===================== RESPONSIVE ===================== */
+/* Se usan selectores algo más específicos para ganar a los
+   estilos que están dentro del <style> de triage_port.html */
+
+@media (max-width: 900px) {
+
+    .detalle-header {
+        padding: 24px 20px;
+    }
+
+    .idioma-portfolio {
+        position: absolute;
+    }
+
+    .detalle-main {
+        padding: 24px 20px 64px;
+        gap: 48px;
+    }
+
+    .detalle-hero {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .detalle-titulo {
+        font-size: clamp(52px, 15vw, 80px);
+    }
+
+    .detalle-tags span {
+        font-size: 22px;
+    }
+
+    .detalle-hero-derecha {
+        padding-top: 0;
+        align-items: stretch;
+        height: auto;
+    }
+
+    .detalle-codigo-caption {
+        text-align: left;
+    }
+
+    .detalle-links {
+        padding-bottom: 0;
+        margin-top: 8px;
+        flex-wrap: wrap;
+    }
+
+    .porque-seccion,
+    .ia-seccion,
+    .proceso-seccion {
+        padding: 32px 20px;
+        gap: 28px;
+    }
+
+    .porque-titulo,
+    .detalle-seccion-label {
+        font-size: clamp(28px, 8vw, 40px);
+    }
+
+    .porque-cards,
+    .ia-grid,
+    .ia-grid-simple,
+    .testimonios-seccion .testimonios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Proceso: pasos en vertical */
+    .proceso-pasos {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    .proceso-paso {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .proceso-linea {
+        flex: none;
+        width: 1px;
+        height: 32px;
+        margin: 12px auto;
+    }
+
+    .estado-actual,
+    .estado-actual-izquierda {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .estado-actual-metricas {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .detalle-dato {
+        padding: 14px;
+    }
+
+    .detalle-dato-numero {
+        font-size: 26px;
+    }
+
+    .detalle-dato-label {
+        font-size: 13px;
+    }
+
+    .ia-bloque .ia-bloque-texto {
+        padding-left: 0;
+    }
+
+    .ia-logos {
+        flex-wrap: wrap;
+    }
+}
