@@ -190,6 +190,19 @@ ul { padding: 0; list-style: none; }
 .titulo-linea { display: block; }
 .sangria { padding-left: .92em; }
 .titulo-rol { text-transform: none; }
+/* La "O" de DevSecOps pintada: mismas medidas que la O de Playfair Display */
+.circulo {
+    display: inline-block;
+    width: .64em; height: .75em;
+    margin: 0 .05em;
+    border-radius: 50%;
+    background: #fff;
+    vertical-align: -.02em;
+    /* La letra sigue ahí (lectores de pantalla, copiar texto) pero invisible */
+    color: transparent;
+    line-height: 0;
+    overflow: hidden;
+}
 
 .lema {
     margin: clamp(24px, 4.2vw, 64px) 0 0 auto;
