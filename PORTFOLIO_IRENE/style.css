@@ -253,13 +253,10 @@ ul { padding: 0; list-style: none; }
 
 .seccion-titulo {
     flex: 1 1 300px;
-    font-family: 'Playfair Display', serif; font-weight: 400;
-    font-size: clamp(42px, 5.2vw, 76px); line-height: 1.2;
+    font-family: 'Archivo', sans-serif; font-weight: 500; text-transform: uppercase;
+    font-size: clamp(36px, 4.4vw, 64px); line-height: .95; letter-spacing: -.045em;
 }
-.seccion-titulo span {
-    display: block;
-    text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .06em;
-}
+.seccion-titulo span { display: block; }
 
 /* Proyectos */
 .galeria {
@@ -325,6 +322,10 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
 .contacto-titulo {
     font-family: 'Playfair Display', serif; font-weight: 400; text-transform: uppercase;
     font-size: clamp(54px, 6.7vw, 96px); line-height: .9;
+}
+.contacto-ciudad {
+    display: flex; align-items: center; gap: 8px; margin-top: 14px;
+    font-size: 14px; text-transform: uppercase; letter-spacing: .02em; opacity: .9;
 }
 .contacto-enlaces { display: flex; flex-wrap: wrap; gap: 8px; }
 .contacto-enlaces .pastilla { height: 46px; padding: 0 20px; }
