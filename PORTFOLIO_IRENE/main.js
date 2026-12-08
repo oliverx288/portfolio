@@ -50,13 +50,6 @@
         }
     };
 
-    /* Textos propios de otras páginas (p. ej. aemps-textos.js en aemps.html) */
-    if (window.TEXTOS_EXTRA) {
-        ["es", "en"].forEach(function (idioma) {
-            Object.assign(textos[idioma], window.TEXTOS_EXTRA[idioma] || {});
-        });
-    }
-
     function cambiarIdioma(idioma) {
         document.documentElement.lang = idioma;
 
