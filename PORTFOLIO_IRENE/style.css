@@ -160,13 +160,17 @@ ul { padding: 0; list-style: none; }
 /* ===================== HERO ===================== */
 .hero {
     position: relative;
-    min-height: clamp(760px, 74vw, 1150px);
+    /* La portada ocupa justo el alto de la ventana: los proyectos empiezan debajo */
+    height: 100vh;
+    height: 100svh;
+    min-height: 560px;
     display: flex; flex-direction: column;
 }
 
 .hero-imagen {
     position: absolute; right: 3%; bottom: 0; z-index: 1;
-    width: min(56%, 860px); height: auto;
+    /* Limitada también por el alto de la pantalla (la imagen es 3:2) */
+    width: min(50%, 860px, 78vh); height: auto;
     pointer-events: none;
     animation: subir 3s cubic-bezier(.22, .61, .24, 1) .2s both;
 }
@@ -179,12 +183,12 @@ ul { padding: 0; list-style: none; }
 .hero-fila {
     position: relative; z-index: 3;
     display: flex; flex-wrap: wrap; column-gap: 24px;
-    padding: clamp(28px, 3.6vw, 56px) var(--margen) 0;
+    padding: clamp(20px, 4vh, 56px) var(--margen) 0;
 }
 
 .titulo {
     font-family: 'Playfair Display', serif; font-weight: 400; text-transform: uppercase;
-    font-size: clamp(56px, calc(30px + 7.6vw), 150px);
+    font-size: clamp(56px, min(30px + 7.6vw, 16vh), 150px);
     line-height: .87;
 }
 .titulo-linea { display: block; }
@@ -210,7 +214,7 @@ ul { padding: 0; list-style: none; }
 }
 .lema-primera { display: inline-block; padding-left: 3.6em; }
 
-.explorar { position: relative; z-index: 3; padding: clamp(28px, 4.4vw, 64px) var(--margen) 0; }
+.explorar { position: relative; z-index: 3; padding: clamp(16px, 4vh, 56px) var(--margen) 0; }
 .explorar a {
     display: inline-flex; align-items: center; gap: clamp(18px, 2.2vw, 30px);
     min-height: 44px;
@@ -221,8 +225,8 @@ ul { padding: 0; list-style: none; }
 /* Tarjeta pequeña con capturas */
 .tarjeta-mini {
     position: absolute; z-index: 3;
-    left: var(--margen); bottom: clamp(36px, 8vw, 120px);
-    width: clamp(170px, 19vw, 270px);
+    left: var(--margen); bottom: clamp(24px, 5vh, 80px);
+    width: clamp(170px, min(19vw, 30vh), 270px);
     animation: entrarTarjeta 1s cubic-bezier(.2, .7, .2, 1) 1.8s both;
 }
 @keyframes entrarTarjeta { from { opacity: 0; transform: translateY(30px) scale(.97); } to { opacity: 1; transform: none; } }
@@ -359,8 +363,8 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
     .cabecera-derecha { gap: 6px; }
     .redes { gap: 4px; }
 
-    .hero { min-height: 640px; }
-    .hero-imagen { right: 0; width: 100%; }
+    .hero { min-height: 600px; }
+    .hero-imagen { right: 0; width: min(100%, (100vh - 420px) * 1.5); }
     .lema { margin-left: 0; }
     .lema-primera { padding-left: 0; }
     .lema br { display: none; }
@@ -380,6 +384,11 @@ a.proyecto:hover .proyecto-imagen img { transform: scale(1.05); }
 
     .contacto { flex-direction: column; align-items: stretch; }
     .contacto-enlaces .pastilla { justify-content: center; flex: 1 1 auto; }
+}
+
+/* Pantallas muy bajas: la tarjeta pequeña no cabe sin tocar el enlace */
+@media (max-height: 680px) {
+    .tarjeta-mini { display: none; }
 }
 
 @media (max-width: 380px) {
