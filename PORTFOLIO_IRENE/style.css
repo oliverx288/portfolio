@@ -160,13 +160,13 @@ ul { padding: 0; list-style: none; }
 /* ===================== HERO ===================== */
 .hero {
     position: relative;
-    min-height: clamp(760px, 66vw, 1100px);
+    min-height: clamp(760px, 74vw, 1150px);
     display: flex; flex-direction: column;
 }
 
 .hero-imagen {
     position: absolute; right: 3%; bottom: 0; z-index: 1;
-    width: min(64%, 980px); height: auto;
+    width: min(56%, 860px); height: auto;
     pointer-events: none;
     animation: subir 3s cubic-bezier(.22, .61, .24, 1) .2s both;
 }
@@ -189,11 +189,7 @@ ul { padding: 0; list-style: none; }
 }
 .titulo-linea { display: block; }
 .sangria { padding-left: .92em; }
-.titulo-rol { font-size: .62em; padding-top: .12em; }
-.circulo {
-    display: inline-block; width: .62em; height: .62em; margin: 0 .03em;
-    border-radius: 50%; background: #fff; vertical-align: -.02em;
-}
+.titulo-rol { text-transform: none; }
 
 .lema {
     margin: clamp(24px, 4.2vw, 64px) 0 0 auto;
