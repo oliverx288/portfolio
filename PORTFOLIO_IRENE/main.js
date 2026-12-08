@@ -48,15 +48,24 @@
         }
     };
 
+    /* Textos propios de otras páginas (p. ej. aemps-textos.js en aemps.html) */
+    if (window.TEXTOS_EXTRA) {
+        ["es", "en"].forEach(function (idioma) {
+            Object.assign(textos[idioma], window.TEXTOS_EXTRA[idioma] || {});
+        });
+    }
+
     function cambiarIdioma(idioma) {
         document.documentElement.lang = idioma;
 
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
-            el.textContent = textos[idioma][el.dataset.i18n];
+            const texto = textos[idioma][el.dataset.i18n];
+            if (texto !== undefined) el.textContent = texto;
         });
         /* Textos con <br>: vienen de este archivo, no del usuario */
         document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
-            el.innerHTML = textos[idioma][el.dataset.i18nHtml];
+            const texto = textos[idioma][el.dataset.i18nHtml];
+            if (texto !== undefined) el.innerHTML = texto;
         });
 
         document.querySelectorAll(".idioma button").forEach(function (boton) {
@@ -122,7 +131,7 @@
     }
 
     function arrancar() {
-        if (sinAnimaciones) return;
+        if (sinAnimaciones || !imagen) return;   // páginas sin la tarjeta de capturas
         clearInterval(temporizador);
         temporizador = setInterval(siguiente, 4000);
     }

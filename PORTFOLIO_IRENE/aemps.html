@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Observatorio AEMPS — Irene Oliver</title>
+    <meta name="description" content="Observatorio de problemas de suministro de medicamentos con datos públicos de la AEMPS: API en FastAPI, histórico diario, asistente por reglas y auditoría de seguridad.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/devicon.min.css">
+</head>
+
+<body>
+<div class="pagina pagina-proyecto">
+
+    <i class="linea"></i><i class="linea"></i><i class="linea"></i><i class="linea"></i>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero hero-proyecto">
+
+        <picture>
+            <source type="image/webp" srcset="aemps-mockup.webp">
+            <img class="hero-imagen" src="aemps-mockup.webp" alt="El Observatorio en un portátil (buscador) y en un móvil (asistente)">
+        </picture>
+
+        <header class="cabecera">
+            <nav class="menu-principal" aria-label="Principal">
+                <a class="pastilla aparece" style="--d:.2s" href="index.html">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <span data-i18n="navInicio">Inicio</span>
+                </a>
+                <a class="pastilla pastilla-blanca aparece" style="--d:.28s" href="index.html#proyectos" data-i18n="navProyectos">Proyectos</a>
+                <a class="pastilla aparece" style="--d:.36s" href="index.html#stack">Stack</a>
+                <a class="pastilla aparece" style="--d:.44s" href="#contacto" data-i18n="navContacto">Contacto</a>
+            </nav>
+
+            <div class="cabecera-derecha">
+                <div class="redes aparece" style="--d:.5s">
+                    <a class="red" href="https://github.com/oliverx288" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a class="red" href="https://www.linkedin.com/in/irene-oliver-oliver/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a class="red" href="mailto:ireneoliverx2@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+
+                <div class="idioma aparece" style="--d:.58s" role="group" aria-label="Idioma">
+                    <button type="button" data-idioma="es" class="activo" aria-pressed="true">ES</button>
+                    <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+                </div>
+
+                <button class="hamburguesa aparece" style="--d:.64s" id="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+
+            <div class="menu-movil" id="menu-movil">
+                <a class="pastilla" href="index.html" data-i18n="navInicio">Inicio</a>
+                <a class="pastilla pastilla-blanca" href="index.html#proyectos" data-i18n="navProyectos">Proyectos</a>
+                <a class="pastilla" href="index.html#stack">Stack</a>
+                <a class="pastilla" href="#contacto" data-i18n="navContacto">Contacto</a>
+            </div>
+        </header>
+
+        <div class="hero-fila">
+            <h1 class="titulo titulo-proyecto">
+                <span class="titulo-linea"><span class="palabra" style="--d:.55s" data-i18n="pTitulo1">Observatorio</span></span>
+                <span class="titulo-linea sangria"><span class="palabra" style="--d:.75s">AEMPS</span></span>
+            </h1>
+            <p class="lema palabra" style="--d:1.15s">
+                <span class="lema-primera" data-i18n="pLema1">Problemas de suministro</span><br>
+                <span data-i18n="pLema2">de medicamentos en España,</span><br>
+                <span data-i18n="pLema3">con histórico diario.</span>
+            </p>
+        </div>
+
+        <div class="proyecto-acciones palabra" style="--d:1.4s">
+            <a class="pastilla pastilla-blanca" href="https://aemps-observatorio.vercel.app" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span data-i18n="verDemo">Ver demo</span></a>
+            <a class="pastilla pastilla-borde" href="https://github.com/oliverx288/aemps-api" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+        </div>
+    </section>
+
+    <!-- ===================== EL PROYECTO ===================== -->
+    <section class="seccion">
+        <h2 class="seccion-titulo"><span data-i18n="pSecProyecto">El proyecto</span></h2>
+        <div class="seccion-cuerpo">
+            <p class="texto-grande" data-i18n="pIntro">Una web para consultar los problemas de suministro de medicamentos que publica la AEMPS. Busca por nombre o código nacional, enseña el detalle de cada problema y tiene un asistente que responde preguntas con los datos de la base.</p>
+            <p class="texto" data-i18n="pIntro2">La AEMPS solo publica los problemas que siguen abiertos: cuando uno se resuelve, desaparece. Este observatorio descarga los datos cada día y los guarda, así que también conserva los que ya se han resuelto.</p>
+
+            <ul class="cifras">
+                <li class="cifra"><span class="cifra-numero">929</span><span class="cifra-texto" data-i18n="pCifra1">problemas activos</span></li>
+                <li class="cifra"><span class="cifra-numero">147</span><span class="cifra-texto" data-i18n="pCifra2">resueltos guardados en el histórico</span></li>
+                <li class="cifra"><span class="cifra-numero">1/<span data-i18n="pDia">día</span></span><span class="cifra-texto" data-i18n="pCifra3">importación automática</span></li>
+                <li class="cifra"><span class="cifra-numero">9/11</span><span class="cifra-texto" data-i18n="pCifra4">hallazgos de seguridad corregidos</span></li>
+            </ul>
+            <p class="nota" data-i18n="pNotaCifras">Cifras de la importación del 8 de diciembre de 2026.</p>
+        </div>
+    </section>
+
+    <!-- ===================== POR QUÉ ===================== -->
+    <section class="seccion">
+        <h2 class="seccion-titulo"><span data-i18n="pSecPorque">Por qué</span></h2>
+        <div class="seccion-cuerpo">
+            <p class="texto" data-i18n="pPorque1">Mi formación es en enfermería, así que los problemas de suministro de medicamentos son un tema que conozco de cerca. Los datos de la AEMPS son públicos, pero solo enseñan el momento actual.</p>
+            <p class="texto" data-i18n="pPorque2">Quería dos cosas: aprender backend con un proyecto real y pequeño que pudiera terminar, y construir algo útil con esos datos. De ahí la idea del observatorio: guardar cada día lo que publica la AEMPS para poder ver la evolución.</p>
+        </div>
+    </section>
+
+    <!-- ===================== CÓMO FUNCIONA ===================== -->
+    <section class="seccion">
+        <h2 class="seccion-titulo"><span data-i18n="pSecFunciona1">Cómo</span><span data-i18n="pSecFunciona2">funciona</span></h2>
+        <div class="seccion-cuerpo">
+            <ol class="pasos">
+                <li class="paso">
+                    <span class="paso-numero">01</span>
+                    <p class="paso-titulo" data-i18n="pPaso1T">Importación diaria</p>
+                    <p class="paso-texto" data-i18n="pPaso1">GitHub Actions ejecuta cada mañana un script en Python que descarga todas las páginas de la API CIMA, comprueba que no falta ningún registro y los guarda en una sola transacción.</p>
+                </li>
+                <li class="paso">
+                    <span class="paso-numero">02</span>
+                    <p class="paso-titulo" data-i18n="pPaso2T">Base con histórico</p>
+                    <p class="paso-texto" data-i18n="pPaso2">SQLite, con el código nacional como clave para no duplicar. Lo que desaparece de la AEMPS no se borra: se marca como resuelto. Cada versión de la base queda en el historial de git.</p>
+                </li>
+                <li class="paso">
+                    <span class="paso-numero">03</span>
+                    <p class="paso-titulo" data-i18n="pPaso3T">API REST</p>
+                    <p class="paso-texto" data-i18n="pPaso3">FastAPI en modo solo lectura, con búsqueda sin tildes, filtros y paginación. Escribí primero el contrato de la API y el frontend se construyó a partir de él.</p>
+                </li>
+                <li class="paso">
+                    <span class="paso-numero">04</span>
+                    <p class="paso-titulo" data-i18n="pPaso4T">Web y asistente</p>
+                    <p class="paso-texto" data-i18n="pPaso4">HTML, CSS y JavaScript sin frameworks, accesible (WCAG AA). El asistente funciona con reglas fijas, sin IA: cada dato que da sale de la base, y si no lo sabe, lo dice.</p>
+                </li>
+            </ol>
+
+            <div class="capturas-proyecto">
+                <figure class="captura-proyecto captura-ancha">
+                    <img src="aemps-resultados.webp" alt="Resultados de búsqueda de ibuprofeno en el Observatorio" loading="lazy">
+                    <figcaption data-i18n="pCap1">Resultados de una búsqueda, con estado, fechas y tipo de problema.</figcaption>
+                </figure>
+                <figure class="captura-proyecto captura-ancha">
+                    <img src="aemps-detalle.webp" alt="Ficha de detalle de un problema de suministro" loading="lazy">
+                    <figcaption data-i18n="pCap2">Ficha de detalle de un medicamento.</figcaption>
+                </figure>
+                <figure class="captura-proyecto captura-movil">
+                    <img src="aemps-asistente-movil.webp" alt="El asistente respondiendo en el móvil" loading="lazy">
+                    <figcaption data-i18n="pCap3">El asistente en el móvil.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SEGURIDAD ===================== -->
+    <section class="seccion">
+        <h2 class="seccion-titulo"><span data-i18n="pSecSeguridad">Seguridad</span></h2>
+        <div class="seccion-cuerpo">
+            <p class="texto" data-i18n="pSeg1">Hice una auditoría de seguridad propia contra mi API y mi web, en local y atacándolas de verdad: no basta con leer el código. Encontré 11 puntos a mejorar, corregí 9 y documenté cómo probé cada uno y qué commit lo arregla.</p>
+            <ul class="hallazgos">
+                <li class="hallazgo">
+                    <p class="hallazgo-titulo" data-i18n="pH1T">Inyección SQL</p>
+                    <p class="hallazgo-texto" data-i18n="pH1">Consultas parametrizadas y orden por lista cerrada. Probé UNION, DROP TABLE, comillas y bytes nulos: la tabla quedó intacta.</p>
+                </li>
+                <li class="hallazgo">
+                    <p class="hallazgo-titulo" data-i18n="pH2T">CORS</p>
+                    <p class="hallazgo-texto" data-i18n="pH2">La lista de orígenes permitidos aceptaba "*", que abre la API a cualquier web. Ahora se valida al arrancar y la API no arranca si hay un comodín.</p>
+                </li>
+                <li class="hallazgo">
+                    <p class="hallazgo-titulo" data-i18n="pH3T">Abuso del asistente</p>
+                    <p class="hallazgo-texto" data-i18n="pH3">Aceptaba mensajes de varios MB. Ahora tiene límite de tamaño, de longitud y de peticiones por IP, y nunca guarda el texto de las preguntas en los logs.</p>
+                </li>
+                <li class="hallazgo">
+                    <p class="hallazgo-titulo" data-i18n="pH4T">Errores y cabeceras</p>
+                    <p class="hallazgo-texto" data-i18n="pH4">Valores enormes provocaban errores 500. Ahora dan 422, los errores no repiten lo que envía el usuario y todas las respuestas llevan cabeceras de seguridad.</p>
+                </li>
+            </ul>
+            <p class="texto" data-i18n="pSeg2">En producción, la base se abre en solo lectura, la documentación automática de la API está apagada y XSS no tiene por dónde entrar: los datos se pintan siempre como texto.</p>
+            <a class="enlace-flecha" href="https://github.com/oliverx288/aemps-api/blob/main/docs/SEGURIDAD.md" target="_blank" rel="noopener"><span data-i18n="pLeerAuditoria">Leer la auditoría completa</span> ↗</a>
+        </div>
+    </section>
+
+    <!-- ===================== HERRAMIENTAS ===================== -->
+    <section class="seccion">
+        <h2 class="seccion-titulo"><span data-i18n="pSecHerramientas">Herramientas</span></h2>
+        <div class="seccion-cuerpo">
+            <ul class="stack-lista">
+                <li class="tecnologia"><i class="devicon-python-plain" style="color:#3776AB"></i>Python</li>
+                <li class="tecnologia"><i class="devicon-fastapi-plain" style="color:#009688"></i>FastAPI</li>
+                <li class="tecnologia"><i class="devicon-sqlite-plain" style="color:#003B57"></i>SQLite</li>
+                <li class="tecnologia"><i class="devicon-javascript-plain" style="color:#E6C400"></i>JavaScript</li>
+                <li class="tecnologia"><i class="devicon-html5-plain" style="color:#E34F26"></i>HTML</li>
+                <li class="tecnologia"><i class="devicon-css3-plain" style="color:#1572B6"></i>CSS</li>
+                <li class="tecnologia"><i class="devicon-githubactions-plain" style="color:#2088FF"></i>GitHub Actions</li>
+                <li class="tecnologia"><i class="devicon-vercel-original" style="color:#171717"></i>Vercel</li>
+            </ul>
+            <p class="texto" data-i18n="pHerr1">Empecé el proyecto en Java con Spring Boot y lo pasé a Python con FastAPI para avanzar más rápido. Lo construí con Claude Code y tres subagentes, uno para backend, otro para UI/UX y otro para frontend, coordinados a partir del contrato de la API. Yo marcaba los requisitos, revisaba cada fase y tomaba las decisiones.</p>
+        </div>
+    </section>
+
+    <!-- ===================== PRÓXIMOS PASOS ===================== -->
+    <section class="seccion">
+        <h2 class="seccion-titulo"><span data-i18n="pSecSiguiente1">Próximos</span><span data-i18n="pSecSiguiente2">pasos</span></h2>
+        <div class="seccion-cuerpo">
+            <ul class="lista-puntos">
+                <li data-i18n="pSig1">Gráficos de evolución con el histórico: cuántos problemas se abren y se cierran, y cuánto duran.</li>
+                <li data-i18n="pSig2">Límite de peticiones compartido entre instancias (por ejemplo, con Redis).</li>
+                <li data-i18n="pSig3">Sustituir el motor de reglas del asistente por un modelo de IA, repitiendo la revisión de seguridad.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <footer class="contacto" id="contacto">
+        <div class="contacto-info">
+            <h2 class="contacto-titulo" data-i18n="navContacto">Contacto</h2>
+            <p class="contacto-ciudad"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Barcelona</p>
+        </div>
+        <div class="contacto-enlaces">
+            <a class="pastilla pastilla-blanca contacto-correo" href="mailto:ireneoliverx2@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>ireneoliverx2@gmail.com</a>
+            <a class="pastilla pastilla-borde" href="https://www.linkedin.com/in/irene-oliver-oliver/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+            <a class="pastilla pastilla-borde" href="https://github.com/oliverx288" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+        </div>
+    </footer>
+
+</div>
+
+<script src="aemps-textos.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
