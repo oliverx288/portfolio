@@ -3,247 +3,211 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Irene Oliver Portfolio</title>
+    <title>Irene Oliver — Ciberseguridad y DevOps</title>
+    <meta name="description" content="Portfolio de Irene Oliver, técnica de ciberseguridad y DevOps en Barcelona.">
 
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Syne:wght@400;700;800&family=DM+Sans:wght@400;500;700&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/devicon.min.css">
 </head>
 
 <body>
+<div class="pagina">
 
-    <!-- Botón idioma -->
-    <div class="idioma-portfolio">
-        <span class="idioma-portfolio-activo">ES</span>
-    </div>
+    <!-- Líneas verticales de fondo -->
+    <i class="linea"></i><i class="linea"></i><i class="linea"></i><i class="linea"></i>
 
-    <!-- Redes sociales lateral izquierdo -->
-    <div class="social-lateral">
-        <a href="https://www.linkedin.com/in/irene-oliver-oliver/" target="_blank" class="social-lateral-link" aria-label="LinkedIn">
-            <i class="fab fa-linkedin"></i>
-        </a>
-        <a href="https://github.com/oliverx288" target="_blank" class="social-lateral-link" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-        </a>
-        <a href="mailto:ireneoliverx2@gmail.com" class="social-lateral-link" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-        </a>
-    </div>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
 
-    <!-- Navegación lateral -->
-    <div class="nav-dots">
-        <span class="dot activo"></span>
-        <span class="dot"></span>
-    </div>
+        <picture>
+            <source type="image/webp" srcset="hero-devices.webp">
+            <img class="hero-imagen" src="macfoto_buena.png" alt="TriPage en portátil y móvil">
+        </picture>
 
-    <!-- Página principal -->
-    <section class="pagina-principal" id="works">
+        <header class="cabecera">
+            <a class="logo aparece" style="--d:.1s" href="#" aria-label="Irene Oliver, inicio">I·O</a>
 
-        <!-- HERO -->
-        <div class="hero-principal">
-            <h1 class="hero-principal-titulo">
-                DEVSEC<span class="letra-circulo"></span>PS
+            <nav class="menu-principal" aria-label="Principal">
+                <a class="pastilla pastilla-blanca aparece" style="--d:.2s" href="#">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <span data-i18n="navInicio">Inicio</span>
+                </a>
+                <a class="pastilla aparece" style="--d:.28s" href="#proyectos" data-i18n="navProyectos">Proyectos</a>
+                <a class="pastilla aparece" style="--d:.36s" href="#stack">Stack</a>
+                <a class="pastilla aparece" style="--d:.44s" href="#contacto" data-i18n="navContacto">Contacto</a>
+            </nav>
+
+            <div class="cabecera-derecha">
+                <div class="redes aparece" style="--d:.5s">
+                    <a class="red" href="https://github.com/oliverx288" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a class="red" href="https://www.linkedin.com/in/irene-oliver-oliver/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a class="red" href="mailto:ireneoliverx2@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+
+                <div class="idioma aparece" style="--d:.58s" role="group" aria-label="Idioma">
+                    <button type="button" data-idioma="es" class="activo" aria-pressed="true">ES</button>
+                    <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+                </div>
+
+                <button class="hamburguesa aparece" style="--d:.64s" id="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+
+            <div class="menu-movil" id="menu-movil">
+                <a class="pastilla pastilla-blanca" href="#" data-i18n="navInicio">Inicio</a>
+                <a class="pastilla" href="#proyectos" data-i18n="navProyectos">Proyectos</a>
+                <a class="pastilla" href="#stack">Stack</a>
+                <a class="pastilla" href="#contacto" data-i18n="navContacto">Contacto</a>
+            </div>
+        </header>
+
+        <div class="hero-fila">
+            <h1 class="titulo">
+                <span class="titulo-linea sangria"><span class="palabra" style="--d:.55s">Irene</span></span>
+                <span class="titulo-linea"><span class="palabra" style="--d:.75s">Oliver</span></span>
+                <span class="titulo-linea titulo-rol"><span class="palabra" style="--d:.95s">DevSec<span class="circulo" aria-hidden="true"></span><span class="solo-lector">o</span>ps</span></span>
             </h1>
+            <p class="lema palabra" style="--d:1.15s">
+                <span class="lema-primera" data-i18n="lema1">Técnica de ciberseguridad</span><br>
+                <span data-i18n="lema2">y DevOps. Cloud, CI/CD y</span><br>
+                <span data-i18n="lema3">seguridad desde Barcelona.</span>
+            </p>
         </div>
 
-        <!-- GRID DE PROYECTOS -->
-        <div class="proyectos-grid">
+        <div class="explorar">
+            <a href="#proyectos" class="palabra" style="--d:1.5s">
+                <span data-i18n="verProyectos">Ver proyectos</span>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+            </a>
+        </div>
 
-            <!-- INTRODUCCIÓN -->
-            <div class="proyecto-card-placeholder">
-                <h2 class="intro-nombre">IRENE OLIVER</h2>
-
-                <p class="intro-texto" id="texto-location">
-                    BASED IN BARCELONA
-                </p>
-
-                <p class="hero-principal-currently" id="texto-currently">
-                    Actualmente trabajo como técnica de ciberseguridad
-                    <br>
-                    y DevOps mientras finalizo mi grado en DAW.
-                </p>
-            </div>
-
-            <!-- PROYECTO -->
-            <div class="proyecto-card">
-
-                <!-- Información -->
-                <div class="proyecto-card-izquierda">
-
-                    <p class="proyectos-label" id="texto-aboutme">
-                        PROYECTO
-                    </p>
-
-                    <h2 class="proyecto-card-titulo" id="proyecto-titulo">
-                        TriPage
-                    </h2>
-
-                    <p class="proyecto-card-desc" id="texto-desc">
-                        Entrenamiento de triaje clínico basado en el protocolo Manchester.
-                    </p>
-
-                    <a href="triage_port.html" class="proyecto-card-link" id="texto-viewproject">
-                        VER PROYECTO
-                    </a>
+        <!-- Tarjeta con capturas de TriPage que van rotando -->
+        <div class="tarjeta-mini">
+            <a href="triage_port.html">
+                <div class="tarjeta-mini-caja">
+                    <img id="tarjeta-mini-img" src="tripage-screen1.webp" alt="Captura de TriPage">
                 </div>
-
-                <!-- Imagen -->
-                <div class="proyecto-card-derecha">
-                    <img src="macfoto_buena.png" alt="TriPage" class="proyecto-card-imagen" id="proyecto-imagen">
-                </div>
-
+                <p class="tarjeta-mini-texto" data-i18n-html="miniTexto">TriPage: entrena el<br>triaje Manchester</p>
+            </a>
+            <div class="barras" id="barras" role="group" aria-label="Capturas de TriPage">
+                <button type="button" class="barra activa" aria-label="Captura 1"><i></i></button>
+                <button type="button" class="barra" aria-label="Captura 2"><i></i></button>
+                <button type="button" class="barra" aria-label="Captura 3"><i></i></button>
             </div>
         </div>
-
-        <!-- STACK -->
-        <div class="stack-footer">
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-html5-plain" style="color:#E34F26"></i></div>
-                <span class="stack-label">HTML</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-css3-plain" style="color:#1572B6"></i></div>
-                <span class="stack-label">CSS</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-javascript-plain" style="color:#E6C400"></i></div>
-                <span class="stack-label">JavaScript</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-python-plain" style="color:#3776AB"></i></div>
-                <span class="stack-label">Python</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-java-plain" style="color:#E76F00"></i></div>
-                <span class="stack-label">Java</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-mysql-plain" style="color:#4479A1"></i></div>
-                <span class="stack-label">MySQL</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-linux-plain" style="color:#171717"></i></div>
-                <span class="stack-label">Linux</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-git-plain" style="color:#F05032"></i></div>
-                <span class="stack-label">Git</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-amazonwebservices-plain" style="color:#FF9900"></i></div>
-                <span class="stack-label">AWS</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-docker-plain" style="color:#2496ED"></i></div>
-                <span class="stack-label">Docker</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-jenkins-plain" style="color:#D24939"></i></div>
-                <span class="stack-label">Jenkins</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><i class="devicon-azure-plain" style="color:#0078D4"></i></div>
-                <span class="stack-label">Azure</span>
-            </div>
-            <div class="stack-icon-wrapper">
-                <div class="stack-icon-pill"><img src="az900.png" alt="AZ-900" class="stack-footer-badge"></div>
-                <span class="stack-label">AZ-900</span>
-            </div>
-        </div>
-
     </section>
 
-    <!-- JAVASCRIPT -->
-    <script>
+    <!-- ===================== PROYECTOS ===================== -->
+    <section class="seccion" id="proyectos">
+        <h2 class="seccion-titulo">
+            <span data-i18n="proy1">Mis</span>
+            <span data-i18n="proy2">últimos</span>
+            <span data-i18n="proy3">proyectos</span>
+        </h2>
 
-        const textos = {
-            es: {
-                aboutme: "PROYECTO",
-                location: "BASED IN BARCELONA",
-                currently:
-                    "Actualmente trabajo como técnica de ciberseguridad<br>" +
-                    "y DevOps mientras finalizo mi grado en DAW.",
-                desc:
-                    "Entrenamiento de triaje clínico basado en el protocolo Manchester.",
-                viewproject: "VER PROYECTO",
-                proximamente: "Proyecto AEMPS",
-                enDesarrollo: "Aplicación de consulta de problemas de suministro de medicamentos. En desarrollo: Fase 1."
-            },
+        <div class="galeria">
+            <a class="proyecto" href="triage_port.html">
+                <div class="proyecto-imagen">
+                    <picture>
+                        <source type="image/webp" srcset="tripage-mock.webp">
+                        <img src="mock_tripage_completo.png" alt="Pantallas de TriPage" loading="lazy">
+                    </picture>
+                </div>
+                <div class="proyecto-cabecera">
+                    <span class="proyecto-nombre">TriPage</span>
+                    <span class="proyecto-tags">HTML · CSS · JS</span>
+                </div>
+                <p class="proyecto-desc" data-i18n="tripageDesc">Simulador de triaje clínico con el protocolo Manchester. 50 casos, en validación con la UPF.</p>
+                <span class="proyecto-enlace"><span data-i18n="verProyecto">Ver proyecto</span> ↗</span>
+            </a>
 
-            en: {
-                aboutme: "PROJECT",
-                location: "BASED IN BARCELONA",
-                currently:
-                    "Currently working as a Cybersecurity & DevOps<br>" +
-                    "technician while finishing my DAW degree.",
-                desc:
-                    "Clinical triage training based on the Manchester protocol.",
-                viewproject: "VIEW PROJECT",
-                proximamente: "AEMPS Project",
-                enDesarrollo: "Application for consulting medication supply problems. In development: Phase 1."
-            }
-        };
+            <div class="proyecto">
+                <div class="proyecto-imagen proyecto-imagen-logo">
+                    <img src="Logo_AEMPS.svg.webp" alt="Logotipo de la AEMPS" loading="lazy">
+                </div>
+                <div class="proyecto-cabecera">
+                    <span class="proyecto-nombre" data-i18n="aempsTitulo">Proyecto AEMPS</span>
+                    <span class="proyecto-tags">Python · FastAPI</span>
+                </div>
+                <p class="proyecto-desc" data-i18n="aempsDesc">Consulta de problemas de suministro de medicamentos con datos de la API CIMA. Auditoría de seguridad incluida.</p>
+                <span class="proyecto-estado" data-i18n="enDesarrollo">En desarrollo</span>
+            </div>
 
-        let idioma = "es";
+            <div class="proyecto">
+                <div class="proyecto-imagen proyecto-imagen-vacia">
+                    <span>Pipeline<br>DevSecOps</span>
+                </div>
+                <div class="proyecto-cabecera">
+                    <span class="proyecto-nombre" data-i18n="proximamente">Próximamente</span>
+                    <span class="proyecto-tags">Docker · Jenkins</span>
+                </div>
+                <p class="proyecto-desc" data-i18n="pipelineDesc">Pipeline de CI/CD con contenedores y análisis de seguridad automático.</p>
+                <span class="proyecto-estado" data-i18n="enPreparacion">En preparación</span>
+            </div>
+        </div>
+    </section>
 
-        /* CAMBIO DE IDIOMA */
-        document.querySelector(".idioma-portfolio-activo").addEventListener("click", () => {
+    <!-- ===================== STACK ===================== -->
+    <section class="seccion" id="stack">
+        <h2 class="seccion-titulo"><span>Stack</span></h2>
 
-            idioma = idioma === "es" ? "en" : "es";
+        <div class="stack">
+            <p class="stack-grupo" data-i18n="grupoDevops">Cloud y DevOps</p>
+            <ul class="stack-lista">
+                <li class="tecnologia"><i class="devicon-docker-plain" style="color:#2496ED"></i>Docker</li>
+                <li class="tecnologia"><i class="devicon-jenkins-plain" style="color:#D24939"></i>Jenkins</li>
+                <li class="tecnologia"><i class="devicon-azure-plain" style="color:#0078D4"></i>Azure</li>
+                <li class="tecnologia"><i class="devicon-amazonwebservices-plain" style="color:#FF9900"></i>AWS</li>
+                <li class="tecnologia"><i class="devicon-linux-plain" style="color:#171717"></i>Linux</li>
+                <li class="tecnologia"><i class="devicon-git-plain" style="color:#F05032"></i>Git</li>
+            </ul>
 
-            document.querySelector(".idioma-portfolio-activo").textContent = idioma.toUpperCase();
-            document.getElementById("texto-aboutme").textContent = textos[idioma].aboutme;
-            document.getElementById("texto-location").textContent = textos[idioma].location;
-            document.getElementById("texto-currently").innerHTML = textos[idioma].currently;
-            document.getElementById("texto-desc").textContent = textos[idioma].desc;
-            document.getElementById("texto-viewproject").textContent = textos[idioma].viewproject;
+            <p class="stack-grupo" data-i18n="grupoDesarrollo">Desarrollo</p>
+            <ul class="stack-lista">
+                <li class="tecnologia"><i class="devicon-python-plain" style="color:#3776AB"></i>Python</li>
+                <li class="tecnologia"><i class="devicon-java-plain" style="color:#E76F00"></i>Java</li>
+                <li class="tecnologia"><i class="devicon-javascript-plain" style="color:#E6C400"></i>JavaScript</li>
+                <li class="tecnologia"><i class="devicon-html5-plain" style="color:#E34F26"></i>HTML</li>
+                <li class="tecnologia"><i class="devicon-css3-plain" style="color:#1572B6"></i>CSS</li>
+                <li class="tecnologia"><i class="devicon-mysql-plain" style="color:#4479A1"></i>MySQL</li>
+            </ul>
 
-        });
+            <p class="stack-grupo" data-i18n="grupoCert">Certificaciones</p>
+            <div class="certificados">
+                <div class="certificado">
+                    <img src="az900-small.webp" alt="" width="40" height="40">
+                    <div><p class="certificado-nombre">AZ-900</p><p class="certificado-origen">Microsoft · 2026</p></div>
+                </div>
+                <div class="certificado">
+                    <i class="devicon-docker-plain" style="color:#2496ED"></i>
+                    <div><p class="certificado-nombre">Docker</p><p class="certificado-origen">OpenWebinars · 2026</p></div>
+                </div>
+                <div class="certificado">
+                    <i class="devicon-jenkins-plain" style="color:#D24939"></i>
+                    <div><p class="certificado-nombre">Jenkins</p><p class="certificado-origen">OpenWebinars · 2026</p></div>
+                </div>
+                <div class="certificado">
+                    <i class="devicon-github-original" style="color:#171717"></i>
+                    <div><p class="certificado-nombre">Git &amp; GitHub</p><p class="certificado-origen">Udemy · 2026</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        /* NAVEGACIÓN DE PROYECTOS */
-        const dots = document.querySelectorAll(".dot");
+    <!-- ===================== CONTACTO ===================== -->
+    <footer class="contacto" id="contacto">
+        <h2 class="contacto-titulo" data-i18n="hablemos">Hablemos</h2>
+        <div class="contacto-enlaces">
+            <a class="pastilla pastilla-blanca" href="mailto:ireneoliverx2@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>ireneoliverx2@gmail.com</a>
+            <a class="pastilla pastilla-borde" href="https://www.linkedin.com/in/irene-oliver-oliver/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+            <a class="pastilla pastilla-borde" href="https://github.com/oliverx288" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+        </div>
+    </footer>
 
-        dots.forEach((dot, i) => {
+</div>
 
-            dot.addEventListener("click", () => {
-
-                dots.forEach(d => {
-                    d.classList.remove("activo");
-                });
-
-                dot.classList.add("activo");
-
-                /* PROYECTO 1 */
-                if (i === 0) {
-
-                    document.getElementById("texto-aboutme").textContent = textos[idioma].aboutme;
-                    document.getElementById("proyecto-titulo").textContent = "TriPage";
-                    document.getElementById("texto-desc").textContent = textos[idioma].desc;
-                    document.getElementById("texto-viewproject").textContent = textos[idioma].viewproject;
-                    document.getElementById("texto-viewproject").href = "triage_port.html";
-                    document.getElementById("proyecto-imagen").src = "macfoto_buena.png";
-                    document.getElementById("proyecto-imagen").style.display = "block";
-
-                }
-
-                /* PROYECTO 2 */
-                else if (i === 1) {
-
-                    document.getElementById("texto-aboutme").textContent = textos[idioma].aboutme;
-                    document.getElementById("proyecto-titulo").textContent = textos[idioma].proximamente;
-                    document.getElementById("texto-desc").textContent = textos[idioma].enDesarrollo;
-                    document.getElementById("texto-viewproject").textContent = "";
-                    document.getElementById("proyecto-imagen").src = "Logo_AEMPS.svg.webp";
-                    document.getElementById("proyecto-imagen").style.display = "block";
-
-                }
-
-            });
-
-        });
-
-    </script>
-
+<script src="main.js" defer></script>
 </body>
 </html>
